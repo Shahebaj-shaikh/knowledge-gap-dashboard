@@ -1,0 +1,408 @@
+{
+  "questions": [
+    {
+      "id": "OXNCFJ_5b8",
+      "question": "Can I change my shipping address after the order is placed?",
+      "department": "Shipping",
+      "category": "Order Status",
+      "type": "unanswered",
+      "confidence": 4,
+      "status": "pending",
+      "context": "Customer opened with a general greeting, then asked about their order from last week before raising this.",
+      "conversationId": "PtBhz2OT",
+      "kbSuggestions": [
+        "KB-290: Order Status overview"
+      ],
+      "urls": [],
+      "attachments": [],
+      "editedAnswer": "",
+      "occurrences": 1,
+      "timestamp": 1785796638238,
+      "updatedAt": 1786124238238
+    },
+    {
+      "id": "sGMkhJDU4a",
+      "question": "Your refund policy page says 14 days but support told me 30, which is right?",
+      "department": "Returns",
+      "category": "Refund Policy",
+      "type": "unanswered",
+      "confidence": 13,
+      "status": "pending",
+      "context": "This came up after the bot successfully resolved a login issue — customer stayed in the chat with a follow-up.",
+      "conversationId": "Ruw7-oj_",
+      "kbSuggestions": [
+        "KB-325: Refund Policy overview"
+      ],
+      "urls": [],
+      "attachments": [],
+      "editedAnswer": "",
+      "occurrences": 4,
+      "timestamp": 1785911838238,
+      "updatedAt": 1786124238238
+    },
+    {
+      "id": "vYCo3c_nPd",
+      "question": "Why does the invoice PDF show a different tax rate than checkout?",
+      "department": "Billing",
+      "category": "Pricing",
+      "type": "hallucination",
+      "confidence": 64,
+      "status": "pending",
+      "context": "Customer referenced a specific order number and pasted a screenshot of an error message.",
+      "conversationId": "gV9qGEYk",
+      "kbSuggestions": [
+        "KB-223: Pricing overview"
+      ],
+      "urls": [],
+      "attachments": [],
+      "editedAnswer": "",
+      "occurrences": 1,
+      "timestamp": 1785969438238,
+      "updatedAt": 1786124238238
+    },
+    {
+      "id": "1rAfK16E4M",
+      "question": "Can I return a custom-engraved item if it arrived damaged?",
+      "department": "Returns",
+      "category": "Refund Policy",
+      "type": "low_confidence",
+      "confidence": 49,
+      "status": "pending",
+      "context": "Third message in the thread; customer sounded frustrated after two earlier bot replies missed the point.",
+      "conversationId": "iqMQloYk",
+      "kbSuggestions": [
+        "KB-462: Refund Policy overview"
+      ],
+      "urls": [],
+      "attachments": [],
+      "editedAnswer": "",
+      "occurrences": 1,
+      "timestamp": 1786081038238,
+      "updatedAt": 1786124238238
+    },
+    {
+      "id": "LRvMQVzlJD",
+      "question": "Why does the invoice PDF show a different tax rate than checkout?",
+      "department": "Billing",
+      "category": "Pricing",
+      "type": "hallucination",
+      "confidence": 58,
+      "status": "pending",
+      "context": "Conversation started on the pricing page chat widget, mid-checkout.",
+      "conversationId": "n5GoWE-_",
+      "kbSuggestions": [
+        "KB-248: Pricing overview"
+      ],
+      "urls": [],
+      "attachments": [],
+      "editedAnswer": "",
+      "occurrences": 1,
+      "timestamp": 1785962238238,
+      "updatedAt": 1786124238238
+    },
+    {
+      "id": "xyJnBr3Uy5",
+      "question": "Your refund policy page says 14 days but support told me 30, which is right?",
+      "department": "Returns",
+      "category": "Refund Policy",
+      "type": "hallucination",
+      "confidence": 46,
+      "status": "pending",
+      "context": "Third message in the thread; customer sounded frustrated after two earlier bot replies missed the point.",
+      "conversationId": "gO4aSKy3",
+      "kbSuggestions": [
+        "KB-152: Refund Policy overview"
+      ],
+      "urls": [],
+      "attachments": [],
+      "editedAnswer": "",
+      "occurrences": 2,
+      "timestamp": 1786001838238,
+      "updatedAt": 1786124238238
+    },
+    {
+      "id": "cl2bsqXLYL",
+      "question": "The export button on the analytics page throws a 500 error",
+      "department": "Technical",
+      "category": "Bug Report",
+      "type": "hallucination",
+      "confidence": 48,
+      "status": "pending",
+      "context": "This came up after the bot successfully resolved a login issue — customer stayed in the chat with a follow-up.",
+      "conversationId": "2OM3SnmU",
+      "kbSuggestions": [
+        "KB-486: Bug Report overview"
+      ],
+      "urls": [],
+      "attachments": [],
+      "editedAnswer": "",
+      "occurrences": 4,
+      "timestamp": 1785778638238,
+      "updatedAt": 1786124238238
+    },
+    {
+      "id": "Pv7BLSil-_",
+      "question": "Why does the invoice PDF show a different tax rate than checkout?",
+      "department": "Billing",
+      "category": "Pricing",
+      "type": "low_confidence",
+      "confidence": 53,
+      "status": "pending",
+      "context": "Customer opened with a general greeting, then asked about their order from last week before raising this.",
+      "conversationId": "HygiyM1O",
+      "kbSuggestions": [
+        "KB-449: Pricing overview"
+      ],
+      "urls": [],
+      "attachments": [],
+      "editedAnswer": "",
+      "occurrences": 1,
+      "timestamp": 1785901038238,
+      "updatedAt": 1786124238238
+    },
+    {
+      "id": "YMDNiATMao",
+      "question": "The export button on the analytics page throws a 500 error",
+      "department": "Technical",
+      "category": "Bug Report",
+      "type": "hallucination",
+      "confidence": 65,
+      "status": "pending",
+      "context": "This came up after the bot successfully resolved a login issue — customer stayed in the chat with a follow-up.",
+      "conversationId": "rxpaJRix",
+      "kbSuggestions": [
+        "KB-226: Bug Report overview"
+      ],
+      "urls": [],
+      "attachments": [],
+      "editedAnswer": "",
+      "occurrences": 3,
+      "timestamp": 1785890238238,
+      "updatedAt": 1786124238238
+    },
+    {
+      "id": "KTUxEBDSGj",
+      "question": "How do I transfer ownership of the workspace to a co-founder?",
+      "department": "Account",
+      "category": "Other",
+      "type": "hallucination",
+      "confidence": 55,
+      "status": "pending",
+      "context": "Conversation started on the pricing page chat widget, mid-checkout.",
+      "conversationId": "TyNXnJPF",
+      "kbSuggestions": [
+        "KB-305: Other overview"
+      ],
+      "urls": [],
+      "attachments": [],
+      "editedAnswer": "",
+      "occurrences": 1,
+      "timestamp": 1786099038239,
+      "updatedAt": 1786124238239
+    },
+    {
+      "id": "FoADMyjfU1",
+      "question": "Can I return a custom-engraved item if it arrived damaged?",
+      "department": "Returns",
+      "category": "Refund Policy",
+      "type": "low_confidence",
+      "confidence": 40,
+      "status": "pending",
+      "context": "Conversation started on the pricing page chat widget, mid-checkout.",
+      "conversationId": "GkMMORok",
+      "kbSuggestions": [
+        "KB-458: Refund Policy overview"
+      ],
+      "urls": [],
+      "attachments": [],
+      "editedAnswer": "",
+      "occurrences": 4,
+      "timestamp": 1786084638239,
+      "updatedAt": 1786124238239
+    },
+    {
+      "id": "1OWlh_8na-",
+      "question": "Why was I charged twice for the same order?",
+      "department": "Billing",
+      "category": "Pricing",
+      "type": "low_confidence",
+      "confidence": 36,
+      "status": "pending",
+      "context": "Conversation started on the pricing page chat widget, mid-checkout.",
+      "conversationId": "2CsoHjNh",
+      "kbSuggestions": [
+        "KB-194: Pricing overview"
+      ],
+      "urls": [],
+      "attachments": [],
+      "editedAnswer": "",
+      "occurrences": 4,
+      "timestamp": 1786048638239,
+      "updatedAt": 1786124238239
+    },
+    {
+      "id": "dc07JnA6Zy",
+      "question": "Can I return a custom-engraved item if it arrived damaged?",
+      "department": "Returns",
+      "category": "Refund Policy",
+      "type": "unanswered",
+      "confidence": 2,
+      "status": "pending",
+      "context": "Conversation started on the pricing page chat widget, mid-checkout.",
+      "conversationId": "88EvEyGn",
+      "kbSuggestions": [
+        "KB-382: Refund Policy overview"
+      ],
+      "urls": [],
+      "attachments": [],
+      "editedAnswer": "",
+      "occurrences": 1,
+      "timestamp": 1786102638239,
+      "updatedAt": 1786124238239
+    },
+    {
+      "id": "5_IlrncPe-",
+      "question": "Why was I charged twice for the same order?",
+      "department": "Billing",
+      "category": "Pricing",
+      "type": "low_confidence",
+      "confidence": 53,
+      "status": "pending",
+      "context": "Customer referenced a specific order number and pasted a screenshot of an error message.",
+      "conversationId": "yu7PR2-5",
+      "kbSuggestions": [
+        "KB-279: Pricing overview"
+      ],
+      "urls": [],
+      "attachments": [],
+      "editedAnswer": "",
+      "occurrences": 1,
+      "timestamp": 1785919038239,
+      "updatedAt": 1786124238239
+    },
+    {
+      "id": "wSlhbvo1Tb",
+      "question": "SSO login redirects me back to the login page in a loop",
+      "department": "Technical",
+      "category": "Login Issue",
+      "type": "unanswered",
+      "confidence": 9,
+      "status": "approved",
+      "context": "Conversation started on the pricing page chat widget, mid-checkout.",
+      "conversationId": "uoP__xee",
+      "kbSuggestions": [
+        "KB-486: Login Issue overview"
+      ],
+      "urls": [],
+      "attachments": [],
+      "editedAnswer": "",
+      "occurrences": 4,
+      "timestamp": 1785919038239,
+      "updatedAt": 1786124238239
+    },
+    {
+      "id": "dLPiafiG_9",
+      "question": "Is there a roadmap item for dark mode in the mobile app?",
+      "department": "Product",
+      "category": "Feature Request",
+      "type": "unanswered",
+      "confidence": 9,
+      "status": "approved",
+      "context": "This came up after the bot successfully resolved a login issue — customer stayed in the chat with a follow-up.",
+      "conversationId": "wh_h-AHy",
+      "kbSuggestions": [
+        "KB-299: Feature Request overview"
+      ],
+      "urls": [],
+      "attachments": [],
+      "editedAnswer": "",
+      "occurrences": 2,
+      "timestamp": 1785998238239,
+      "updatedAt": 1786124238239
+    },
+    {
+      "id": "co1SguY60f",
+      "question": "Can I change my shipping address after the order is placed?",
+      "department": "Shipping",
+      "category": "Order Status",
+      "type": "hallucination",
+      "confidence": 43,
+      "status": "rejected",
+      "context": "Third message in the thread; customer sounded frustrated after two earlier bot replies missed the point.",
+      "conversationId": "cLHHHELV",
+      "kbSuggestions": [
+        "KB-293: Order Status overview"
+      ],
+      "urls": [],
+      "attachments": [],
+      "editedAnswer": "",
+      "occurrences": 1,
+      "timestamp": 1786113438239,
+      "updatedAt": 1786124238239
+    },
+    {
+      "id": "bqiaYg-zE1",
+      "question": "Do you offer a discount for annual billing on the Team plan?",
+      "department": "Billing",
+      "category": "Pricing",
+      "type": "low_confidence",
+      "confidence": 92,
+      "status": "learned",
+      "context": "Third message in the thread; customer sounded frustrated after two earlier bot replies missed the point.",
+      "conversationId": "Nxj7hMgB",
+      "kbSuggestions": [
+        "KB-251: Pricing overview"
+      ],
+      "urls": [],
+      "attachments": [],
+      "editedAnswer": "",
+      "occurrences": 7,
+      "timestamp": 1785861438239,
+      "updatedAt": 1786124238239
+    },
+    {
+      "id": "xjw42iClyL",
+      "question": "Do you ship to freight-forwarding addresses in Miami?",
+      "department": "Shipping",
+      "category": "Order Status",
+      "type": "low_confidence",
+      "confidence": 88,
+      "status": "learned",
+      "context": "Third message in the thread; customer sounded frustrated after two earlier bot replies missed the point.",
+      "conversationId": "1hjENxMo",
+      "kbSuggestions": [
+        "KB-404: Order Status overview"
+      ],
+      "urls": [],
+      "attachments": [],
+      "editedAnswer": "",
+      "occurrences": 3,
+      "timestamp": 1785955038239,
+      "updatedAt": 1786124238239
+    }
+  ],
+  "kbArticles": [
+    {
+      "id": "Knpkr5Nkae",
+      "question": "Do you offer a discount for annual billing on the Team plan?",
+      "answer": "Approved answer covering: Do you offer a discount for annual billing on the Team plan?",
+      "category": "Pricing",
+      "department": "Billing",
+      "urls": [],
+      "attachments": [],
+      "sourceQuestionId": "bqiaYg-zE1",
+      "createdAt": 1785861438239
+    },
+    {
+      "id": "AGw-c6pYsV",
+      "question": "Do you ship to freight-forwarding addresses in Miami?",
+      "answer": "Approved answer covering: Do you ship to freight-forwarding addresses in Miami?",
+      "category": "Order Status",
+      "department": "Shipping",
+      "urls": [],
+      "attachments": [],
+      "sourceQuestionId": "xjw42iClyL",
+      "createdAt": 1785955038239
+    }
+  ]
+}
